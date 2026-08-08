@@ -1,0 +1,14 @@
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\bin\Debug\net10.0\Secondlesson.exe
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\bin\Debug\net10.0\Secondlesson.deps.json
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\bin\Debug\net10.0\Secondlesson.runtimeconfig.json
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\bin\Debug\net10.0\Secondlesson.dll
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\bin\Debug\net10.0\Secondlesson.pdb
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\obj\Debug\net10.0\Secondlesson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\obj\Debug\net10.0\Secondlesson.AssemblyInfoInputs.cache
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\obj\Debug\net10.0\Secondlesson.AssemblyInfo.cs
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\obj\Debug\net10.0\Secondlesson.csproj.CoreCompileInputs.cache
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\obj\Debug\net10.0\Secondlesson.dll
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\obj\Debug\net10.0\refint\Secondlesson.dll
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\obj\Debug\net10.0\Secondlesson.pdb
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\obj\Debug\net10.0\Secondlesson.genruntimeconfig.cache
+C:\Users\mardin it\OneDrive\Desktop\css projects\Secondlesson\obj\Debug\net10.0\ref\Secondlesson.dll
